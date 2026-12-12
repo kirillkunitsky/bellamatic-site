@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<title>Bellamatic — брендбук</title>
+<meta property="og:image" content="https://bellamatic-site.vercel.app/assets/og.png">
+<meta name="description" content="Брендбук Bellamatic: логотип, варіації, палітра, типографіка, графіка, фото, тон голосу і приклади застосування.">
+<style>
+@font-face{font-family:Manrope;src:url(../fonts/Manrope-400.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Manrope;src:url(../fonts/Manrope-500.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Manrope;src:url(../fonts/Manrope-600.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Manrope;src:url(../fonts/Manrope-700.woff2) format("woff2");font-weight:700}
+@font-face{font-family:Manrope;src:url(../fonts/Manrope-800.woff2) format("woff2");font-weight:800}
+@page{size:297mm 210mm;margin:0}
+:root{--night:#24122A;--plum:#3B1E3F;--orchid:#7A4A78;--champ:#C9A27E;--champd:#8A6440;--nude:#E9D8CB;--ivory:#F7F1EA;--ink:#1F1A1E;--muted:#6E6169;--line:rgba(59,30,63,.16)}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:Manrope,Arial,sans-serif;color:var(--ink);background:#d9cfd5;font-size:10.5pt;line-height:1.5}
+.page{width:297mm;height:210mm;position:relative;overflow:hidden;background:var(--ivory);padding:16mm 18mm 14mm;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto}
+.dark{background:var(--night);color:var(--ivory)}
+.plum{background:var(--plum);color:var(--ivory)}
+h1,h2,h3,h4{margin:0;letter-spacing:-.02em;font-weight:700}
+p{margin:0}
+.kicker{font-size:8.5pt;font-weight:700;color:var(--champd);letter-spacing:.06em}
+.dark .kicker,.plum .kicker{color:var(--champ)}
+.ptitle{font-size:30pt;line-height:1.05;color:var(--plum);margin-top:3mm}
+.dark .ptitle,.plum .ptitle{color:var(--ivory)}
+.intro{max-width:150mm;color:var(--muted);margin-top:4mm;font-size:11pt}
+.dark .intro,.plum .intro{color:#D9CDD5}
+.foot{position:absolute;left:18mm;right:18mm;bottom:8mm;display:flex;justify-content:space-between;font-size:7.5pt;color:var(--muted)}
+.dark .foot,.plum .foot{color:#A898A3}
+.row{display:flex;gap:6mm}
+.col{flex:1}
+.box{border-radius:4mm;display:flex;align-items:center;justify-content:center;position:relative}
+.cap{font-size:8pt;color:var(--muted);margin-top:2mm}
+.dark .cap{color:#BFB0BA}
+img{display:block}
+/* cover */
+.cover{display:flex;flex-direction:column;justify-content:space-between;background:var(--night) url(../assets/pattern-night.svg);background-size:24mm 24mm}
+.cover .center{flex:1;display:flex;align-items:center;justify-content:center}
+.cover .center div{background:var(--night);padding:10mm 16mm;border-radius:6mm}
+.cover .meta{display:flex;justify-content:space-between;color:#D9CDD5;font-size:10pt;background:var(--night);padding:3mm 0}
+/* palette */
+.sw{flex:1;border-radius:3mm;padding:4mm;display:flex;flex-direction:column;justify-content:flex-end;font-size:8pt;line-height:1.45}
+.sw b{font-size:10.5pt;display:block;margin-bottom:1.5mm}
+table{border-collapse:collapse;width:100%;font-size:9pt}
+th,td{text-align:left;padding:2.2mm 3mm;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-size:8pt;color:var(--muted);font-weight:600}
+.pill{display:inline-block;padding:1.5mm 3mm;border-radius:2mm;font-weight:600}
+.ok{color:#2F6B45;font-weight:700}.warn{color:#9A5B18;font-weight:700}
+/* donts */
+.dont{flex:1}
+.dont .box{height:40mm;background:#fff;overflow:hidden}
+.dont .x{position:absolute;top:2.5mm;right:2.5mm;width:6mm;height:6mm;border-radius:50%;background:#A33A2E;color:#fff;font-size:9pt;font-weight:700;display:flex;align-items:center;justify-content:center}
+.dont p{font-size:9pt;margin-top:2mm;color:var(--ink)}
+/* type */
+.scale td:first-child{width:24mm;color:var(--muted);font-size:8pt}
+.scale td:nth-child(3){width:46mm;color:var(--muted);font-size:8pt}
+/* voice */
+.v{flex:1;border-top:1.5pt solid var(--plum);padding-top:4mm}
+.v h3{font-size:13pt;color:var(--plum)}
+.v p{color:var(--muted);font-size:9.5pt;margin-top:2mm}
+.yes,.no{font-size:9pt;margin-top:3mm;padding:3mm;border-radius:2mm}
+.yes{background:#E6EFE8;color:#1F4A30}
+.no{background:#F6E3DF;color:#7A2A20}
+.yes b,.no b{display:block;font-size:7.5pt;letter-spacing:.05em;margin-bottom:1mm}
+/* mockups */
+.story{width:52mm;height:92mm;border-radius:4mm;overflow:hidden;background:var(--night);color:var(--ivory);position:relative}
+.dl{display:none;justify-content:center;gap:12px;padding:0 16px 20px;font-size:15px}.dl a{color:#3B1E3F;font-weight:700;background:#F7F1EA;border-radius:99px;padding:10px 18px;text-decoration:none}
+.card{width:85mm;height:55mm;border-radius:2mm;position:relative;overflow:hidden;border:1px solid rgba(59,30,63,.18)}
+html,body{overflow-x:hidden}
+@media screen and (max-width:1180px){.page{zoom:.9}}
+@media screen and (max-width:900px){.page{zoom:.68}}
+@media screen and (max-width:700px){.page{zoom:.5}}
+@media screen and (max-width:500px){.page{zoom:.33}}
+@media screen and (max-width:380px){.page{zoom:.3}}
+@media screen{
+  body{padding:24px 0}
+  .page{margin:0 auto 24px;box-shadow:0 10px 40px rgba(36,18,42,.18)}
+  .dl{display:flex!important}
+}
+</style>
+<script>
+(function(){var s=document.createElement('style');document.head.appendChild(s);function f(){var w=Math.min((document.documentElement.clientWidth||window.innerWidth)-24,1400);s.textContent='@media screen{.page{zoom:'+Math.min(1.25,w/1123).toFixed(3)+'}}'}f();addEventListener('resize',f)})();
+</script>
+</head>
+<body>
+<div class="dl"><a href="../brandbook/Bellamatic_Brandbook.pdf" download>Завантажити PDF</a><a href="../">Сайт Bellamatic</a></div>
+
+<!-- 1 COVER -->
+<section class="page cover dark">
+  <div class="kicker">БРЕНДБУК · ВЕРСІЯ 1.0</div>
+  <div class="center"><div><img src="../assets/Bellamatic_vertical_reverse.svg" alt="Bellamatic" style="height:70mm"></div></div>
+  <div class="meta"><span>CRM для салонів і мереж краси</span><span>Грудень 2026</span></div>
+</section>
+
+<!-- 2 IDEA -->
+<section class="page">
+  <div class="kicker">01 · ІДЕЯ</div>
+  <h2 class="ptitle">Краса, що працює сама</h2>
+  <div class="row" style="margin-top:12mm;gap:14mm">
+    <div class="col">
+      <p style="font-size:13pt;line-height:1.45;color:var(--plum)">Bellamatic = bella + automatic. Ми робимо так, щоб салон і мережа працювали спокійно й точно: кожне звернення має відповідального, кожен запис — своє місце, кожна людина в команді — свої права.</p>
+      <p style="margin-top:6mm;color:var(--muted)">Бренд звертається до власників і керівників мереж краси. Він має відчуватися як дорогий салон — тихо, впевнено, доглянуто — і як точний інструмент без зайвого шуму.</p>
+      <div class="row" style="margin-top:10mm;gap:5mm">
+        <div class="col"><b style="color:var(--plum)">Елегантний</b><p class="cap">без кричущих кольорів і ефектів</p></div>
+        <div class="col"><b style="color:var(--plum)">Точний</b><p class="cap">конкретика замість обіцянок</p></div>
+        <div class="col"><b style="color:var(--plum)">Турботливий</b><p class="cap">про клієнта, команду і дані</p></div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="box" style="height:110mm;background:var(--night)">
+        <img src="../assets/Bellamatic_mark_color.svg" alt="" style="height:80mm">
+      </div>
+      <p class="cap">Знак — квітка з чотирьох пелюсток. Простір між ними утворює чотирипроменеву іскру: знак розумної автоматизації всередині б'юті-сфери.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Bellamatic · Брендбук</span><span>2</span></div>
+</section>
+
+<!-- 3 LOGO SYSTEM -->
+<section class="page">
+  <div class="kicker">02 · ЛОГОТИП</div>
+  <h2 class="ptitle">Знак і вордмарк</h2>
+  <p class="intro">Основна версія — горизонтальна. Вертикальну використовуємо у квадратних і вузьких форматах, знак окремо — для аватарів, іконки застосунку і фавікона. Вордмарк набрано Manrope SemiBold з трохи щільнішим трекінгом і переведено в криві: не набирайте його заново.</p>
+  <div class="row" style="margin-top:9mm">
+    <div style="flex:1.6">
+      <div class="box" style="height:62mm;background:#fff"><img src="../assets/Bellamatic_horizontal_color.svg" alt="" style="height:30mm"></div>
+      <p class="cap">Основний горизонтальний лок-ап</p>
+    </div>
+    <div class="col">
+      <div class="box" style="height:62mm;background:#fff"><img src="../assets/Bellamatic_vertical_color.svg" alt="" style="height:50mm"></div>
+      <p class="cap">Вертикальний лок-ап</p>
+    </div>
+  </div>
+  <div class="row" style="margin-top:6mm">
+    <div class="col">
+      <div class="box" style="height:40mm;background:#fff"><img src="../assets/Bellamatic_mark_color.svg" alt="" style="height:36mm"></div>
+      <p class="cap">Лише знак</p>
+    </div>
+    <div class="col">
+      <div class="box" style="height:40mm;background:var(--night)"><img src="../assets/Bellamatic_app-icon.svg" alt="" style="height:30mm"></div>
+      <p class="cap">Іконка застосунку</p>
+    </div>
+    <div style="flex:2">
+      <div class="box" style="height:40mm;background:#fff"><img src="../assets/Bellamatic_wordmark_plum.svg" alt="" style="height:14mm"></div>
+      <p class="cap">Лише вордмарк — коли знак уже є поруч (наприклад, у шапці застосунку)</p>
+    </div>
+  </div>
+  <div class="foot"><span>Bellamatic · Брендбук</span><span>3</span></div>
+</section>
+
+<!-- 4 COLOR VERSIONS -->
+<section class="page">
+  <div class="kicker">03 · ВАРІАЦІЇ</div>
+  <h2 class="ptitle">Колір, монохром і фон</h2>
+  <div class="row" style="margin-top:9mm">
+    <div class="col"><div class="box" style="height:44mm;background:var(--ivory);border:1px solid rgba(59,30,63,.18)"><img src="../assets/Bellamatic_horizontal_color.svg" alt="" style="height:20mm"></div><p class="cap">Кольоровий на світлому</p></div>
+    <div class="col"><div class="box" style="height:44mm;background:var(--night)"><img src="../assets/Bellamatic_horizontal_reverse.svg" alt="" style="height:20mm"></div><p class="cap">Кольоровий на темному</p></div>
+    <div class="col"><div class="box" style="height:44mm;background:var(--plum)"><img src="../assets/Bellamatic_horizontal_reverse.svg" alt="" style="height:20mm"></div><p class="cap">На сливовому</p></div>
+  </div>
+  <div class="row" style="margin-top:6mm">
+    <div class="col"><div class="box" style="height:44mm;background:#fff;border:1px solid rgba(59,30,63,.18)"><img src="../assets/Bellamatic_horizontal_black.svg" alt="" style="height:20mm"></div><p class="cap">Монохром чорний — друк в одну фарбу, документи</p></div>
+    <div class="col"><div class="box" style="height:44mm;background:#141114"><img src="../assets/Bellamatic_horizontal_white.svg" alt="" style="height:20mm"></div><p class="cap">Монохром білий — тиснення, темні матеріали</p></div>
+    <div class="col"><div class="box" style="height:44mm;background:url(../img/salon-1600.webp) center/cover;overflow:hidden"><div style="position:absolute;left:0;top:0;width:100%;height:100%;background:rgba(36,18,42,.58);border-radius:4mm"></div><img src="../assets/Bellamatic_horizontal_white.svg" alt="" style="height:20mm;position:relative"></div><p class="cap">На фото — білий знак і затемнення 50–60% кольором «Нічний баклажан»</p></div>
+  </div>
+  <div class="foot"><span>Bellamatic · Брендбук</span><span>4</span></div>
+</section>
+
+<!-- 5 CLEAR SPACE -->
+<section class="page">
+  <div class="kicker">04 · ОХОРОННЕ ПОЛЕ</div>
+  <h2 class="ptitle">Простір і мінімальний розмір</h2>
+  <p class="intro">Одиниця X — половина висоти знака. Навколо логотипа завжди лишається щонайменше X вільного простору: жодного тексту, краю сторінки чи іншого лого всередині.</p>
+  <div class="row" style="margin-top:10mm;gap:12mm">
+    <div style="flex:1.5">
+      <div class="box" style="height:92mm;background:#fff">
+        <div style="position:relative;width:124.3mm;height:37.6mm;background:rgba(201,162,126,.16);border:1px dashed #A898A3">
+          <div style="position:absolute;left:9.4mm;top:9.4mm;right:9.4mm;bottom:9.4mm;border:1px dashed #8A6440;background:#fff"></div>
+          <img src="../assets/Bellamatic_horizontal_color.svg" alt="" style="position:absolute;left:0;top:0;height:37.6mm">
+          <div style="position:absolute;left:0;top:14mm;width:9.4mm;text-align:center;font-weight:700;color:#8A6440">X</div>
+          <div style="position:absolute;right:0;top:14mm;width:9.4mm;text-align:center;font-weight:700;color:#8A6440">X</div>
+          <div style="position:absolute;left:0;right:0;top:1.8mm;text-align:center;font-weight:700;color:#8A6440">X</div>
+          <div style="position:absolute;left:0;right:0;bottom:1.8mm;text-align:center;font-weight:700;color:#8A6440">X</div>
+        </div>
+      </div>
+      <p class="cap">Файли з пакета вже містять охоронне поле — розміщуйте їх як є, без обрізання.</p>
+    </div>
+    <div class="col">
+      <h3 style="font-size:13pt;color:var(--plum)">Мінімальний розмір</h3>
+      <table style="margin-top:4mm">
+        <tr><th>Версія</th><th>Екран</th><th>Друк</th></tr>
+        <tr><td>Горизонтальна</td><td>120 px завширшки</td><td>30 мм</td></tr>
+        <tr><td>Вертикальна</td><td>80 px завширшки</td><td>20 мм</td></tr>
+        <tr><td>Лише знак</td><td>16 px</td><td>6 мм</td></tr>
+      </table>
+      <div class="row" style="margin-top:8mm;align-items:flex-end;gap:5mm">
+        <img src="../assets/Bellamatic_horizontal_color.svg" alt="" style="width:32mm">
+        <img src="../assets/Bellamatic_mark_color.svg" alt="" style="width:9mm">
+        <img src="../assets/Bellamatic_mark_color.svg" alt="" style="width:6mm">
+      </div>
+      <p class="cap" style="margin-top:3mm">Менше за мінімум вордмарк злипається — використовуйте лише знак.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Bellamatic · Брендбук</span><span>5</span></div>
+</section>
+
+<!-- 6 DONTS -->
+<section class="page">
+  <div class="kicker">05 · ЗАБОРОНЕНО</div>
+  <h2 class="ptitle">Як не можна використовувати логотип</h2>
+  <div class="row" style="margin-top:10mm">
+    <div class="dont"><div class="box"><span class="x">×</span><img src="../brandbook/bad-stretch.svg" alt="" style="height:12mm;width:72mm"></div><p>Не розтягувати й не стискати</p></div>
+    <div class="dont"><div class="box"><span class="x">×</span><img src="../brandbook/bad-colors.svg" alt="" style="height:20mm"></div><p>Не змінювати кольори</p></div>
+    <div class="dont"><div class="box"><span class="x">×</span><img src="../assets/Bellamatic_horizontal_color.svg" alt="" style="height:20mm;transform:rotate(-14deg)"></div><p>Не обертати й не нахиляти</p></div>
+  </div>
+  <div class="row" style="margin-top:8mm">
+    <div class="dont"><div class="box" style="background:#E9D8CB"><span class="x">×</span><img src="../brandbook/bad-shadow.svg" alt="" style="height:20mm"></div><p>Не додавати тіні, обводки й ефекти</p></div>
+    <div class="dont"><div class="box" style="background:url(../img/hands-1600.webp) center/cover"><span class="x">×</span><img src="../assets/Bellamatic_horizontal_color.svg" alt="" style="height:20mm"></div><p>Не ставити кольорову версію на строкате фото без затемнення</p></div>
+    <div class="dont"><div class="box"><span class="x">×</span><div style="display:flex;align-items:center;gap:3mm"><span style="font-family:Georgia,serif;font-size:20pt;color:var(--plum);font-style:italic">Bellamatic</span><img src="../assets/Bellamatic_mark_color.svg" alt="" style="height:14mm"></div></div><p>Не набирати вордмарк іншим шрифтом і не переставляти елементи</p></div>
+  </div>
+  <div class="foot"><span>Bellamatic · Брендбук</span><span>6</span></div>
+</section>
+
+<!-- 7 PALETTE -->
+<section class="page">
+  <div class="kicker">06 · ПАЛІТРА</div>
+  <h2 class="ptitle">Кольори</h2>
+  <p class="intro">Основа — глибокі сливові тони і світла «слонова кістка». Шампань — акцент: кнопки, знак, тонкі деталі. Значення CMYK орієнтовні, для друку перевіряйте пробою.</p>
+  <div class="row" style="margin-top:8mm;height:58mm;gap:4mm">
+    <div class="sw" style="background:#24122A;color:#F7F1EA;flex:1.3"><b>Нічний баклажан</b>HEX #24122A<br>RGB 36 18 42<br>CMYK 14 57 0 84</div>
+    <div class="sw" style="background:#3B1E3F;color:#F7F1EA;flex:1.3"><b>Слива</b>HEX #3B1E3F<br>RGB 59 30 63<br>CMYK 6 52 0 75</div>
+    <div class="sw" style="background:#C9A27E;color:#24122A;flex:1.3"><b>Шампань</b>HEX #C9A27E<br>RGB 201 162 126<br>CMYK 0 19 37 21</div>
+    <div class="sw" style="background:#F7F1EA;color:#3B1E3F;border:1px solid rgba(59,30,63,.18);flex:1.3"><b>Слонова кістка</b>HEX #F7F1EA<br>RGB 247 241 234<br>CMYK 0 2 5 3</div>
+  </div>
+  <div class="row" style="margin-top:4mm;height:36mm;gap:4mm">
+    <div class="sw" style="background:#7A4A78;color:#fff"><b>Орхідея</b>#7A4A78 · RGB 122 74 120<br>CMYK 0 39 2 52</div>
+    <div class="sw" style="background:#8A6440;color:#fff"><b>Темна шампань</b>#8A6440 · RGB 138 100 64<br>CMYK 0 28 54 46</div>
+    <div class="sw" style="background:#E9D8CB;color:#3B1E3F"><b>Нюд</b>#E9D8CB · RGB 233 216 203<br>CMYK 0 7 13 9</div>
+    <div class="sw" style="background:#1F1A1E;color:#F7F1EA"><b>Графіт</b>#1F1A1E · RGB 31 26 30<br>CMYK 0 16 3 88</div>
+    <div class="sw" style="background:#6E6169;color:#fff"><b>Тауп</b>#6E6169 · RGB 110 97 105<br>CMYK 0 12 5 57</div>
+  </div>
+  <p style="margin-top:7mm;font-weight:600;color:var(--plum);font-size:9.5pt">Пропорції в макеті</p>
+  <div style="display:flex;height:8mm;border-radius:2mm;overflow:hidden;margin-top:2mm;font-size:7.5pt;font-weight:700">
+    <div style="width:55%;background:#F7F1EA;color:#3B1E3F;display:flex;align-items:center;padding-left:3mm;border:1px solid rgba(59,30,63,.18)">Світлі фони 55%</div>
+    <div style="width:30%;background:#24122A;color:#F7F1EA;display:flex;align-items:center;padding-left:3mm">Баклажан і слива 30%</div>
+    <div style="width:10%;background:#E9D8CB;color:#3B1E3F;display:flex;align-items:center;padding-left:2mm">Нюд 10%</div>
+    <div style="width:5%;background:#C9A27E"></div>
+  </div>
+  <p class="cap">Шампань — до 5%: акценти, кнопки, знак.</p>
+  <div class="foot"><span>Bellamatic · Брендбук</span><span>7</span></div>
+</section>
+
+<!-- 8 CONTRAST -->
+<section class="page">
+  <div class="kicker">06 · ПАЛІТРА</div>
+  <h2 class="ptitle">Контраст тексту</h2>
+  <p class="intro">Поріг WCAG AA: 4,5 : 1 для звичайного тексту, 3 : 1 для великого (від 24 px або 19 px жирним). Перевірено розрахунком для кожної пари.</p>
+  <table style="margin-top:8mm">
+    <tr><th>Пара</th><th>Приклад</th><th>Контраст</th><th>Для чого</th></tr>
+    <tr><td>Графіт на слоновій кістці</td><td><span class="pill" style="background:#F7F1EA;color:#1F1A1E;border:1px solid rgba(59,30,63,.18)">Основний текст</span></td><td class="ok">15,3 : 1</td><td>Основний текст</td></tr>
+    <tr><td>Слива на слоновій кістці</td><td><span class="pill" style="background:#F7F1EA;color:#3B1E3F;border:1px solid rgba(59,30,63,.18)">Заголовок</span></td><td class="ok">13,0 : 1</td><td>Заголовки, посилання</td></tr>
+    <tr><td>Тауп на слоновій кістці</td><td><span class="pill" style="background:#F7F1EA;color:#6E6169;border:1px solid rgba(59,30,63,.18)">Допоміжний текст</span></td><td class="ok">5,2 : 1</td><td>Описи, підписи</td></tr>
+    <tr><td>Слонова кістка на баклажані</td><td><span class="pill" style="background:#24122A;color:#F7F1EA">Текст на темному</span></td><td class="ok">15,7 : 1</td><td>Текст на темних блоках</td></tr>
+    <tr><td>Шампань на баклажані</td><td><span class="pill" style="background:#24122A;color:#C9A27E">Акцент</span></td><td class="ok">7,5 : 1</td><td>Акцентні слова на темному</td></tr>
+    <tr><td>Баклажан на шампані</td><td><span class="pill" style="background:#C9A27E;color:#24122A">Отримати демо</span></td><td class="ok">7,5 : 1</td><td>Головна кнопка</td></tr>
+    <tr><td>Слива на нюді</td><td><span class="pill" style="background:#E9D8CB;color:#3B1E3F">Текст на нюді</span></td><td class="ok">10,5 : 1</td><td>Текст на теплих секціях</td></tr>
+    <tr><td>Темна шампань на слоновій кістці</td><td><span class="pill" style="background:#F7F1EA;color:#8A6440;border:1px solid rgba(59,30,63,.18)">Мітка</span></td><td class="ok">4,7 : 1</td><td>Мітки, номери кроків</td></tr>
+    <tr><td>Тауп на нюді</td><td><span class="pill" style="background:#E9D8CB;color:#6E6169">Дрібний текст</span></td><td class="warn">4,2 : 1</td><td>Лише великий текст; для абзаців беріть сливу</td></tr>
+    <tr><td>Шампань на слоновій кістці</td><td><span class="pill" style="background:#F7F1EA;color:#C9A27E;border:1px solid rgba(59,30,63,.18)">Не для тексту</span></td><td class="warn">2,1 : 1</td><td>Лише знак і декор, не текст</td></tr>
+  </table>
+  <div class="foot"><span>Bellamatic · Брендбук</span><span>8</span></div>
+</section>
+
+<!-- 9 TYPE -->
+<section class="page">
+  <div class="kicker">07 · ТИПОГРАФІКА</div>
+  <h2 class="ptitle">Manrope — один шрифт на все</h2>
+  <div class="row" style="margin-top:8mm;gap:12mm">
+    <div style="flex:.8">
+      <div style="font-size:64pt;line-height:1;font-weight:700;color:var(--plum);letter-spacing:-.03em">Аа Bb</div>
+      <p style="margin-top:5mm;color:var(--muted)">Геометричний гротеск без засічок з повною підтримкою кирилиці й латиниці. Безкоштовний, Google Fonts (ліцензія OFL). Засічкові шрифти в бренді не використовуємо.</p>
+      <div style="margin-top:6mm;font-size:12pt;color:var(--plum);line-height:1.7">
+        <div style="font-weight:400">Regular 400 — основний текст</div>
+        <div style="font-weight:500">Medium 500 — навігація, підписи</div>
+        <div style="font-weight:600">SemiBold 600 — підзаголовки, вордмарк</div>
+        <div style="font-weight:700">Bold 700 — заголовки, кнопки</div>
+      </div>
+      <p class="cap" style="margin-top:5mm">Заголовки: трекінг −2…−3,5%, міжрядковий 1,0–1,15. Текст: трекінг 0, міжрядковий 1,5–1,6, рядок до 70 знаків.</p>
+    </div>
+    <div class="col">
+      <table class="scale">
+        <tr><th>Рівень</th><th>Зразок</th><th>Веб · друк · інтерліньяж</th></tr>
+        <tr><td>H1</td><td style="font-size:28pt;font-weight:700;color:var(--plum);letter-spacing:-.03em;line-height:1">Кожен запис</td><td>56–84 px · 40 pt · 1,02</td></tr>
+        <tr><td>H2</td><td style="font-size:20pt;font-weight:700;color:var(--plum);letter-spacing:-.025em;line-height:1.1">Що робить система</td><td>32–56 px · 28 pt · 1,06</td></tr>
+        <tr><td>H3</td><td style="font-size:15pt;font-weight:700;color:var(--plum);line-height:1.2">Одна картка клієнта</td><td>24 px · 18 pt · 1,2</td></tr>
+        <tr><td>H4</td><td style="font-size:13pt;font-weight:700;color:var(--plum)">Журнал записів</td><td>20 px · 14 pt · 1,3</td></tr>
+        <tr><td>H5</td><td style="font-size:11.5pt;font-weight:600;color:var(--plum)">Налаштування мережі</td><td>18 px · 12 pt · 1,35</td></tr>
+        <tr><td>H6</td><td style="font-size:9pt;font-weight:700;color:var(--champd);letter-spacing:.06em">МІТКА РОЗДІЛУ</td><td>13 px · 9 pt · 1,4, +6%</td></tr>
+        <tr><td>Текст</td><td style="font-size:10.5pt">Записи синхронізуються автоматично.</td><td>17–18 px · 10,5 pt · 1,6</td></tr>
+        <tr><td>Підпис</td><td style="font-size:8.5pt;color:var(--muted)">Оновлено сьогодні о 09:30</td><td>14 px · 8 pt · 1,45</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="foot"><span>Bellamatic · Брендбук</span><span>9</span></div>
+</section>
+
+<!-- 10 GRAPHICS -->
+<section class="page">
+  <div class="kicker">08 · ГРАФІКА</div>
+  <h2 class="ptitle">Елементи, патерн, іконки</h2>
+  <div class="row" style="margin-top:9mm">
+    <div class="col"><div class="box" style="height:52mm;background:#24122A url(../assets/pattern-night.svg);background-size:16mm 16mm"></div><p class="cap">Патерн на темному — обкладинки, фони презентацій</p></div>
+    <div class="col"><div class="box" style="height:52mm;background:#F7F1EA url(../assets/pattern-ivory.svg);background-size:16mm 16mm;border:1px solid rgba(59,30,63,.18)"></div><p class="cap">Патерн на світлому — пакування, бланки</p></div>
+    <div class="col"><div class="box" style="height:52mm;background:#fff;gap:8mm"><img src="../assets/element-petal.svg" alt="" style="height:30mm"><img src="../assets/element-sparkle.svg" alt="" style="height:16mm"></div><p class="cap">Пелюстка й іскра — окремі елементи: маркери списків, кути макетів, анімація</p></div>
+  </div>
+  <h3 style="font-size:13pt;color:var(--plum);margin-top:8mm">Стиль іконок</h3>
+  <div class="row" style="margin-top:4mm;align-items:center">
+    <div style="flex:1.4;display:flex;gap:7mm;color:var(--plum)">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3B1E3F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10h6"/></svg>
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3B1E3F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="7"/><path d="M12 9v4l3 2M10 3h4"/></svg>
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3B1E3F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 9h16M9 3v4M15 3v4M9 14l2 2 4-4"/></svg>
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3B1E3F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg>
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3B1E3F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3B1E3F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg>
+    </div>
+    <p class="col" style="color:var(--muted);font-size:9.5pt">Лінійні іконки на сітці 24 px, лінія 1,6 px, заокруглені кінці й з'єднання, без заливок і градієнтів. Колір — слива або орхідея; на темному — слонова кістка. Емодзі замість іконок не використовуємо.</p>
+  </div>
+  <div class="foot"><span>Bellamatic · Брендбук</span><span>10</span></div>
+</section>
+
+<!-- 11 PHOTO -->
+<section class="page">
+  <div class="kicker">09 · ФОТО</div>
+  <h2 class="ptitle">Стиль фотографій</h2>
+  <div class="row" style="margin-top:8mm;height:80mm">
+    <div style="flex:1.3;border-radius:4mm;background:url(../img/salon-1600.webp) center/cover"></div>
+    <div class="col" style="border-radius:4mm;background:url(../img/hands-1600.webp) center/cover"></div>
+    <div class="col" style="border-radius:4mm;background:url(../img/admin-1600.webp) center/cover"></div>
+  </div>
+  <div class="row" style="margin-top:7mm;gap:10mm">
+    <div class="col"><b style="color:var(--plum)">Так</b><p style="color:var(--muted);margin-top:2mm">М'яке денне світло, теплі нюдові й сливові тони, спокійні інтер'єри, руки майстра, деталі процедур. Мала глибина різкості. Люди — природно, у роботі.</p></div>
+    <div class="col"><b style="color:var(--plum)">Ні</b><p style="color:var(--muted);margin-top:2mm">Стокові усмішки в камеру, холодне офісне світло, неонові кольори, «до/після» з реальними клієнтами без їхньої письмової згоди, читабельні дані клієнтів на екранах.</p></div>
+    <div class="col"><b style="color:var(--plum)">Обробка</b><p style="color:var(--muted);margin-top:2mm">Теплий баланс білого, знижена насиченість зелених і синіх. Текст поверх фото — лише на затемненні 50–60% баклажаном.</p></div>
+  </div>
+  <p class="cap" style="margin-top:5mm">Фото на цій сторінці — згенеровані референси настрою, не зйомка реальних салонів.</p>
+  <div class="foot"><span>Bellamatic · Брендбук</span><span>11</span></div>
+</section>
+
+<!-- 12 VOICE -->
+<section class="page">
+  <div class="kicker">10 · ТОН ГОЛОСУ</div>
+  <h2 class="ptitle">Як говорить Bellamatic</h2>
+  <div class="row" style="margin-top:10mm;gap:7mm">
+    <div class="v"><h3>Спокійно</h3><p>Ми знімаємо хаос, а не додаємо його. Без знаків оклику й тиску.</p>
+      <div class="yes"><b>ТАК</b>Жодна заявка не залишиться без відповідального.</div>
+      <div class="no"><b>НІ</b>Терміново! Ви втрачаєте клієнтів щохвилини!!!</div></div>
+    <div class="v"><h3>Конкретно</h3><p>Описуємо, що саме зміниться в робочому дні, а не «інноваційні рішення».</p>
+      <div class="yes"><b>ТАК</b>Задача ставиться з діалогу однією кнопкою.</div>
+      <div class="no"><b>НІ</b>Інноваційна екосистема для синергії бізнесу.</div></div>
+    <div class="v"><h3>Турботливо</h3><p>Говоримо про людей: клієнтів, адміністраторів, майстрів — і про їхні дані.</p>
+      <div class="yes"><b>ТАК</b>Телефон клієнта бачать лише ті, кому це потрібно.</div>
+      <div class="no"><b>НІ</b>Повний контроль над персоналом.</div></div>
+    <div class="v"><h3>Чесно</h3><p>Не обіцяємо того, чого ще немає. Заплановане так і називаємо — «скоро».</p>
+      <div class="yes"><b>ТАК</b>Програма лояльності — скоро.</div>
+      <div class="no"><b>НІ</b>Підвищимо виручку на 300% за місяць.</div></div>
+  </div>
+  <p class="cap" style="margin-top:7mm">Звертаємось на «ви». Мова — українська, у міжнародних матеріалах — англійська. Назву Bellamatic пишемо латиницею й не відмінюємо.</p>
+  <div class="foot"><span>Bellamatic · Брендбук</span><span>12</span></div>
+</section>
+
+<!-- 13 SOCIAL -->
+<section class="page" style="background:var(--nude)">
+  <div class="kicker">11 · ЗАСТОСУВАННЯ</div>
+  <h2 class="ptitle">Соцмережі</h2>
+  <div class="row" style="margin-top:8mm;align-items:flex-start;gap:9mm">
+    <div style="width:44mm">
+      <div style="width:40mm;height:40mm;border-radius:50%;overflow:hidden;background:var(--night);display:flex;align-items:center;justify-content:center"><img src="../assets/Bellamatic_mark_color.svg" alt="" style="width:40mm"></div>
+      <p class="cap">Аватар Instagram — знак на баклажані, в межах кола</p>
+      <div style="margin-top:6mm;width:40mm;height:40mm;border-radius:9mm;overflow:hidden"><img src="../assets/Bellamatic_app-icon.svg" alt="" style="width:40mm"></div>
+      <p class="cap">Іконка застосунку</p>
+    </div>
+    <div>
+      <div class="story">
+        <div style="height:46mm;background:url(../img/admin-1600.webp) center/cover"></div>
+        <div style="padding:5mm">
+          <div style="font-size:7pt;color:var(--champ);font-weight:700;letter-spacing:.06em">BELLAMATIC</div>
+          <div style="font-size:13pt;font-weight:700;line-height:1.1;margin-top:2mm">Жодна заявка без відповіді</div>
+          <div style="font-size:7pt;color:#D9CDD5;margin-top:2mm">Усі месенджери салону в одному вікні</div>
+          <div style="margin-top:4mm;background:var(--champ);color:var(--night);border-radius:20mm;text-align:center;font-weight:700;font-size:7.5pt;padding:2mm 0">Отримати демо</div>
+        </div>
+      </div>
+      <p class="cap">Сторіз 1080 × 1920</p>
+    </div>
+    <div class="col">
+      <div style="width:100%;height:68mm;border-radius:3mm;overflow:hidden;background:var(--night);display:flex;position:relative">
+        <div style="flex:1.2;padding:8mm;display:flex;flex-direction:column;justify-content:space-between;color:var(--ivory)">
+          <img src="../assets/Bellamatic_horizontal_reverse.svg" alt="" style="height:9mm;width:auto;margin-left:-3mm;align-self:flex-start">
+          <div>
+            <div style="font-size:17pt;font-weight:700;line-height:1.08;letter-spacing:-.02em">Кожен клієнт почутий. Кожен запис <span style="color:var(--champ)">на своєму місці.</span></div>
+            <div style="font-size:8pt;color:#D9CDD5;margin-top:3mm">CRM для салонів і мереж краси</div>
+          </div>
+        </div>
+        <div style="flex:.8;background:url(../img/salon-1600.webp) center/cover"></div>
+      </div>
+      <p class="cap">Банер для соцмереж і посилань 1200 × 630</p>
+    </div>
+  </div>
+  <div class="foot"><span>Bellamatic · Брендбук</span><span>13</span></div>
+</section>
+
+<!-- 14 PRINT -->
+<section class="page">
+  <div class="kicker">11 · ЗАСТОСУВАННЯ</div>
+  <h2 class="ptitle">Візитка</h2>
+  <div class="row" style="margin-top:14mm;gap:14mm;justify-content:center">
+    <div style="width:85mm;flex:none">
+      <div class="card" style="background:#24122A url(../assets/pattern-night.svg);background-size:12mm 12mm;display:flex;align-items:center;justify-content:center">
+        <div style="background:var(--night);padding:4mm 6mm;border-radius:2mm"><img src="../assets/Bellamatic_vertical_reverse.svg" alt="" style="height:30mm"></div>
+      </div>
+      <p class="cap">Лицьовий бік · 85 × 55 мм</p>
+    </div>
+    <div style="width:85mm;flex:none">
+      <div class="card" style="background:var(--ivory);padding:7mm 7mm 6mm;display:flex;flex-direction:column;justify-content:space-between">
+        <div>
+          <div style="font-size:12pt;font-weight:700;color:var(--plum)">Ім'я Прізвище</div>
+          <div style="font-size:8pt;color:var(--muted)">Посада</div>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:flex-end">
+          <div style="font-size:7.5pt;color:var(--ink);line-height:1.6">+380 00 000 00 00<br>name@domain<br>domain</div>
+          <img src="../assets/Bellamatic_mark_color.svg" alt="" style="height:14mm;margin:-3mm">
+        </div>
+      </div>
+      <p class="cap">Зворотний бік — шаблон, контакти підставляються</p>
+    </div>
+  </div>
+  <p class="intro" style="margin:14mm auto 0;text-align:center">Папір щільний матовий, лицьовий бік — друк баклажаном у дві фарби або тиснення знака кольором «шампань».</p>
+  <div class="foot"><span>Bellamatic · Брендбук</span><span>14</span></div>
+</section>
+
+<!-- 15 FILES -->
+<section class="page dark">
+  <div class="kicker">12 · ФАЙЛИ</div>
+  <h2 class="ptitle">Пакет логотипів</h2>
+  <p class="intro">Усі версії — у SVG (вектор, для сайту й друку) і PNG (прозорий фон, 2048 px для лок-апів, 1024 px для знака).</p>
+  <div class="row" style="margin-top:9mm;gap:10mm;font-size:9.5pt;color:#E6DCE2">
+    <div class="col">horizontal_color · horizontal_reverse<br>horizontal_on-light · horizontal_on-dark<br>horizontal_black · horizontal_white</div>
+    <div class="col">vertical_color · vertical_reverse<br>vertical_on-dark<br>vertical_black · vertical_white</div>
+    <div class="col">mark_color · mark_plum<br>mark_black · mark_white<br>avatar · app-icon · wordmark_plum</div>
+  </div>
+  <div style="position:absolute;left:18mm;right:18mm;bottom:22mm;display:flex;align-items:center;justify-content:space-between">
+    <img src="../assets/Bellamatic_horizontal_reverse.svg" alt="" style="height:16mm;margin-left:-5mm">
+    <span style="color:#BFB0BA;font-size:9pt">Версія 1.0 · грудень 2026</span>
+  </div>
+  <div class="foot"><span>Bellamatic · Брендбук</span><span>15</span></div>
+</section>
+
+</body>
+</html>
