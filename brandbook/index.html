@@ -70,22 +70,27 @@ th{font-size:8pt;color:var(--muted);font-weight:600}
 .yes b,.no b{display:block;font-size:7.5pt;letter-spacing:.05em;margin-bottom:1mm}
 /* mockups */
 .story{width:52mm;height:92mm;border-radius:4mm;overflow:hidden;background:var(--night);color:var(--ivory);position:relative}
-.dl{display:none;justify-content:center;gap:12px;padding:0 16px 20px;font-size:15px}.dl a{color:#3B1E3F;font-weight:700;background:#F7F1EA;border-radius:99px;padding:10px 18px;text-decoration:none}
+.dl{display:none;justify-content:center;gap:12px;padding:0 16px 20px;font-size:15px}.dl a{color:#3B1E3F;font-weight:700;background:#F7F1EA;border-radius:99px;padding:12px 18px;min-height:44px;text-decoration:none}
 .card{width:85mm;height:55mm;border-radius:2mm;position:relative;overflow:hidden;border:1px solid rgba(59,30,63,.18)}
 html,body{overflow-x:hidden}
-@media screen and (max-width:1180px){.page{zoom:.9}}
-@media screen and (max-width:900px){.page{zoom:.68}}
-@media screen and (max-width:700px){.page{zoom:.5}}
-@media screen and (max-width:500px){.page{zoom:.33}}
-@media screen and (max-width:380px){.page{zoom:.3}}
+:root{--s:1}
+@media screen and (max-width:1180px){:root{--s:.9}}
+@media screen and (max-width:1040px){:root{--s:.8}}
+@media screen and (max-width:900px){:root{--s:.68}}
+@media screen and (max-width:760px){:root{--s:.55}}
+@media screen and (max-width:620px){:root{--s:.44}}
+@media screen and (max-width:500px){:root{--s:.36}}
+@media screen and (max-width:420px){:root{--s:.33}}
+@media screen and (max-width:375px){:root{--s:.3}}
 @media screen{
   body{padding:24px 0}
-  .page{margin:0 auto 24px;box-shadow:0 10px 40px rgba(36,18,42,.18)}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  .page{transform:scale(var(--s));transform-origin:0 0;margin:0 0 calc(210mm*(var(--s) - 1) + 20px) calc((100% - 297mm*var(--s))/2);box-shadow:0 10px 40px rgba(36,18,42,.18)}
   .dl{display:flex!important}
 }
 </style>
 <script>
-(function(){var s=document.createElement('style');document.head.appendChild(s);function f(){var w=Math.min((document.documentElement.clientWidth||window.innerWidth)-24,1400);s.textContent='@media screen{.page{zoom:'+Math.min(1.25,w/1123).toFixed(3)+'}}'}f();addEventListener('resize',f)})();
+(function(){var s=document.createElement('style');document.head.appendChild(s);function f(){var w=Math.min((document.documentElement.clientWidth||window.innerWidth)-24,1400);s.textContent='@media screen{:root{--s:'+Math.min(1.25,w/1123).toFixed(4)+'}}'}f();addEventListener('resize',f)})();
 </script>
 </head>
 <body>
